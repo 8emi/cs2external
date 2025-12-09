@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="externalassaultcube/externalassaultcube.vcxproj" Id="944e1716-7d3d-4d43-baba-65e0b09404b4" />
+</Solution>
